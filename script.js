@@ -162,6 +162,7 @@
 
   function signupFormMarkup(prefix = "dialog") {
     const emailId = `EMAIL-${prefix}`;
+    const firstNameId = `VORNAME-${prefix}`;
     const formId = `sib-form-${prefix}`;
     return `
       <div class="sib-form">
@@ -184,6 +185,17 @@
           </div>
           <div class="sib-container--large sib-container--vertical">
             <form id="${formId}" method="POST" action="${BREVO_ACTION}" data-type="subscription" data-brevo-extra-form novalidate>
+              <div class="sib-input sib-form-block">
+                <div class="form__entry entry_block">
+                  <div class="form__label-row">
+                    <label class="entry__label" for="${firstNameId}">Gib deinen Namen ein</label>
+                    <div class="entry__field">
+                      <input class="input" type="text" id="${firstNameId}" name="VORNAME" maxlength="200" autocomplete="off" value="" placeholder="Dein Name">
+                    </div>
+                  </div>
+                  <label class="entry__error entry__error--primary"></label>
+                </div>
+              </div>
               <div class="sib-input sib-form-block">
                 <div class="form__entry entry_block">
                   <div class="form__label-row">
