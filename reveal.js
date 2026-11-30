@@ -84,6 +84,8 @@
     const contentEl = options.contentEl;
     const sparklesEl = options.sparklesEl;
     const confettiEl = options.confettiEl;
+    const actionsEl = options.actionsEl || null;
+    const downloadEl = options.downloadEl || null;
 
     let currentDoor = null;
     let playerRunning = false;
@@ -339,6 +341,65 @@
       wireAngel();
     }
 
+    /* Download-Button gibt es nur bei Audio-Tueren, der Termin-Button steht
+       auf jeder Tuere. Beides sitzt unter dem Umschlag und erscheint erst,
+       wenn der Umschlag offen ist. */
+    function showActions() {
+      if (!actionsEl || !currentDoor) return;
+      const isAudio = typeOf(currentDoor) === "audio";
+      if (downloadEl) {
+        if (isAudio) {
+          const src = audioSrc(currentDoor.day);
+          const ext = /\.wav(\?|$)/i.test(src) ? "wav" : "mp3";
+          downloadEl.setAttribute("href", src);
+          downloadEl.setAttribute("download", `Adventskalender-Tuer-${pad(currentDoor.day)}.${ext}`);
+          downloadEl.hidden = false;
+        } else {
+          downloadEl.hidden = true;
+          downloadEl.removeAttribute("download");
+          downloadEl.setAttribute("href", "#");
+        }
+      }
+      actionsEl.hidden = false;
+      window.requestAnimationFrame(() => actionsEl.classList.add("is-visible"));
+    }
+
+    function hideActions() {
+      if (!actionsEl) return;
+      actionsEl.classList.remove("is-visible");
+      actionsEl.hidden = true;
+    }
+
+    /* Daten-URLs werden beim Klick in einen Blob umgewandelt: das laedt auch
+       auf iOS zuverlaessig herunter, wo data:-Downloads oft nur abspielen. */
+    function wireDownload() {
+      if (!downloadEl) return;
+      downloadEl.addEventListener("click", (event) => {
+        const href = downloadEl.getAttribute("href") || "";
+        if (!href.startsWith("data:")) return;
+        event.preventDefault();
+        const comma = href.indexOf(",");
+        if (comma < 0) return;
+        const meta = href.slice(0, comma);
+        const mime = (/data:([^;]+)/.exec(meta) || [])[1] || "audio/mpeg";
+        try {
+          const binary = window.atob(href.slice(comma + 1));
+          const bytes = new Uint8Array(binary.length);
+          for (let i = 0; i < binary.length; i += 1) bytes[i] = binary.charCodeAt(i);
+          const url = URL.createObjectURL(new Blob([bytes], { type: mime }));
+          const link = document.createElement("a");
+          link.href = url;
+          link.download = downloadEl.getAttribute("download") || "audio.mp3";
+          document.body.appendChild(link);
+          link.click();
+          link.remove();
+          window.setTimeout(() => URL.revokeObjectURL(url), 10000);
+        } catch (err) {
+          window.location.href = href;
+        }
+      });
+    }
+
     function open() {
       if (!currentDoor || !doorEl || !envelopeEl || doorEl.classList.contains("is-open")) return;
       clearTimers();
@@ -355,6 +416,7 @@
           later(() => {
             envelopeEl.classList.add("is-open");
             spawnConfetti();
+            later(showActions, 320);
             later(() => {
               const rect = envelopeEl.getBoundingClientRect();
               const header = document.querySelector(".site-header");
@@ -376,6 +438,7 @@
     function reset() {
       clearTimers();
       stopPlayer();
+      hideActions();
       if (sparklesEl) sparklesEl.innerHTML = "";
       if (confettiEl) confettiEl.innerHTML = "";
       if (doorEl) {
@@ -391,6 +454,8 @@
     function isOpen() {
       return Boolean(doorEl && doorEl.classList.contains("is-open"));
     }
+
+    wireDownload();
 
     return { setDoor, open, reset, isOpen };
   }

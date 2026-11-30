@@ -56,7 +56,9 @@
     envelopeEl: $("#doorEnvelope"),
     contentEl: $("#doorContent"),
     sparklesEl: $("#doorSparkles"),
-    confettiEl: $("#doorConfetti")
+    confettiEl: $("#doorConfetti"),
+    actionsEl: $("#doorActions"),
+    downloadEl: $("#doorDownload")
   });
 
   reveal.setDoor(doorData);
