@@ -341,6 +341,19 @@
       wireAngel();
     }
 
+    /* Dateiname beim Download: der Titel des Tueren-Audios, nicht der
+       interne Dateiname. Klammer-Zusaetze und unzulaessige Zeichen raus. */
+    function downloadFileName(door, ext) {
+      const title = String(door.title || "")
+        .replace(/\(\s*ca\.?\s*\d+\s*min\.?\s*\)/gi, "")
+        .replace(/[\\/:*?"<>|]+/g, " ")
+        .replace(/\s+/g, " ")
+        .replace(/^[\s.\-–—]+|[\s.\-–—]+$/g, "")
+        .slice(0, 90)
+        .trim();
+      return `${title || "Adventskalender"} - Audio.${ext}`;
+    }
+
     /* Download-Button gibt es nur bei Audio-Tueren, der Termin-Button steht
        auf jeder Tuere. Beides sitzt unter dem Umschlag und erscheint erst,
        wenn der Umschlag offen ist. */
@@ -352,7 +365,7 @@
           const src = audioSrc(currentDoor.day);
           const ext = /\.wav(\?|$)/i.test(src) ? "wav" : "mp3";
           downloadEl.setAttribute("href", src);
-          downloadEl.setAttribute("download", `Adventskalender-Tuer-${pad(currentDoor.day)}.${ext}`);
+          downloadEl.setAttribute("download", downloadFileName(currentDoor, ext));
           downloadEl.hidden = false;
         } else {
           downloadEl.hidden = true;
