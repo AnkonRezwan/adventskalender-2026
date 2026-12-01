@@ -212,7 +212,7 @@
                 <label class="consent" for="CONSENT-${prefix}">
                   <input class="consent__input" type="checkbox" id="CONSENT-${prefix}" required aria-describedby="consent-error-${prefix}">
                   <span class="consent__box" aria-hidden="true"></span>
-                  <span class="consent__text">Yes! Schick mir den Adventskalender und den Newsletter der Laura Seiler Life Coaching GmbH mit Impulsen und Angeboten. Abmelden geht jederzeit mit einem Klick in jeder E-Mail. Mehr in der <a href="https://gabriele-storz.de/privacy/" target="_blank" rel="noopener">Datenschutzerklärung</a>.</span>
+                  <span class="consent__text">Yes! Schick mir den Adventskalender und den Newsletter von Gabriele Storz mit Impulsen und Angeboten. Abmelden geht jederzeit mit einem Klick in jeder E-Mail. Mehr in der <a href="https://gabriele-storz.de/privacy/" target="_blank" rel="noopener">Datenschutzerklärung</a>.</span>
                 </label>
                 <p class="consent__error" id="consent-error-${prefix}" role="alert" hidden></p>
               </div>
