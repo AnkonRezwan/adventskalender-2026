@@ -1954,6 +1954,30 @@ p {
   line-height: 1.6;
 }
 
+.calendar-raffle {
+  max-width: 46rem;
+  margin: 28px auto 0;
+  padding: 18px 24px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.55);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 1.25vw, 1.2rem);
+  line-height: 1.6;
+  text-align: center;
+}
+
+.calendar-raffle::before {
+  content: "✦";
+  display: block;
+  margin-bottom: 8px;
+  color: var(--gold-deep);
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  letter-spacing: 0.3em;
+}
+
 .calendar-hint {
   margin-top: 12px;
   color: var(--muted);
@@ -4103,6 +4127,13 @@ p {
 
   .calendar-panel__foot p {
     font-size: 0.6rem;
+  }
+
+  .calendar-raffle {
+    margin-top: 20px;
+    padding: 14px 16px;
+    border-radius: 14px;
+    font-size: 0.95rem;
   }
 
   .calendar-hint {
