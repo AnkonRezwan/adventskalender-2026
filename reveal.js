@@ -35,13 +35,14 @@
 
   /* Echte Aufnahmen liegen als MP3 unter assets/audio – ein File pro Tag.
      Nur das Türchen des Tages lädt, der Rest bleibt unberührt. */
-  const REAL_AUDIO_DAYS = new Set([1, 3, 5, 7]);
+  const REAL_AUDIO_DAYS = new Set([1, 3, 5, 7, 9]);
 
   const AUDIO_LENGTHS = {
     1: "ca. 7 Min.",
     3: "ca. 5 Min.",
     5: "ca. 5 Min.",
-    7: "ca. 9 Min."
+    7: "ca. 9 Min.",
+    9: "ca. 11 Min."
   };
 
   /* Echte Tage laden ihre MP3, alle anderen den Platzhalter-Ton. */

@@ -538,7 +538,7 @@ Texte in Anführungszeichen sind wörtlich so auf der Seite.
 >
 > **Kiefer und Schultern loslassen**
 >
-> Player: ▶ · Fortschrittsbalken · Laufzeit „ca. 5 Min.“
+> Player: ▶ · Fortschrittsbalken · Laufzeit „ca. 11 Min.“
 >
 > [Meine Osteopathie kennenlernen →]
 >
@@ -549,7 +549,7 @@ Texte in Anführungszeichen sind wörtlich so auf der Seite.
 - [Audio herunterladen] → Datei „Kiefer und Schultern loslassen - Audio.mp3“
 - [Termin buchen] → https://calendly.com/gabriele-storz/the-path-of-grace-erstgesprach
 
-**Audio-Stand:** noch Platzhalter-Ton — das echte Audio fehlt noch.
+**Audio-Stand:** echter Track eingebunden (ca. 11 Min.).
 
 ---
 
@@ -1384,6 +1384,6 @@ Texte in Anführungszeichen sind wörtlich so auf der Seite.
 
 ## Offene Punkte
 
-- Echte Audios fehlen noch bei Türchen 09, 11, 13, 15, 17, 19, 21, 23 — dort läuft derzeit der Platzhalter-Ton.
+- Echte Audios fehlen noch bei Türchen 11, 13, 15, 17, 19, 21, 23 — dort läuft derzeit der Platzhalter-Ton.
 - Türchen 2 ist das einzige Coupon-Türchen (Code WZA3N268).
 - Die Tages-Logik: ein Türchen ist „heute“ am eigenen Datum, danach „geöffnet“, davor „geschlossen“.
