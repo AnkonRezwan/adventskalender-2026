@@ -645,7 +645,7 @@ Texte in Anführungszeichen sind wörtlich so auf der Seite.
 >
 > **Yoga-Impuls – die Wirbelsäule wecken**
 >
-> Player: ▶ · Fortschrittsbalken · Laufzeit „ca. 5 Min.“
+> Player: ▶ · Fortschrittsbalken · Laufzeit „ca. 7 Min.“
 >
 > [Zu meinen Yogastunden →]
 >
@@ -656,7 +656,7 @@ Texte in Anführungszeichen sind wörtlich so auf der Seite.
 - [Audio herunterladen] → Datei „Yoga-Impuls – die Wirbelsäule wecken - Audio.mp3“
 - [Termin buchen] → https://calendly.com/gabriele-storz/the-path-of-grace-erstgesprach
 
-**Audio-Stand:** noch Platzhalter-Ton — das echte Audio fehlt noch.
+**Audio-Stand:** echter Track eingebunden (ca. 7 Min.).
 
 ---
 
@@ -752,7 +752,7 @@ Texte in Anführungszeichen sind wörtlich so auf der Seite.
 >
 > **Dein inneres Feuer – sanfter Atem**
 >
-> Player: ▶ · Fortschrittsbalken · Laufzeit „ca. 5 Min.“
+> Player: ▶ · Fortschrittsbalken · Laufzeit „ca. 6 Min.“
 >
 > [Zu „Tief spüren“ →]
 >
@@ -763,7 +763,7 @@ Texte in Anführungszeichen sind wörtlich so auf der Seite.
 - [Audio herunterladen] → Datei „Dein inneres Feuer – sanfter Atem - Audio.mp3“
 - [Termin buchen] → https://calendly.com/gabriele-storz/the-path-of-grace-erstgesprach
 
-**Audio-Stand:** noch Platzhalter-Ton — das echte Audio fehlt noch.
+**Audio-Stand:** echter Track eingebunden (ca. 6 Min.).
 
 ---
 
@@ -859,7 +859,7 @@ Texte in Anführungszeichen sind wörtlich so auf der Seite.
 >
 > **Sinnlichkeit im Alltag – Berührung, die nährt**
 >
-> Player: ▶ · Fortschrittsbalken · Laufzeit „ca. 5 Min.“
+> Player: ▶ · Fortschrittsbalken · Laufzeit „ca. 9 Min.“
 >
 > [Zu „Tief spüren“ →]
 >
@@ -870,7 +870,7 @@ Texte in Anführungszeichen sind wörtlich so auf der Seite.
 - [Audio herunterladen] → Datei „Sinnlichkeit im Alltag – Berührung, die nährt - Audio.mp3“
 - [Termin buchen] → https://calendly.com/gabriele-storz/the-path-of-grace-erstgesprach
 
-**Audio-Stand:** noch Platzhalter-Ton — das echte Audio fehlt noch.
+**Audio-Stand:** echter Track eingebunden (ca. 9 Min.).
 
 ---
 
@@ -966,7 +966,7 @@ Texte in Anführungszeichen sind wörtlich so auf der Seite.
 >
 > **Loslass-Ritual – was willst du nicht mehr tragen?**
 >
-> Player: ▶ · Fortschrittsbalken · Laufzeit „ca. 5 Min.“
+> Player: ▶ · Fortschrittsbalken · Laufzeit „ca. 6 Min.“
 >
 > [Orientierungsgespräch buchen →]
 >
@@ -977,7 +977,7 @@ Texte in Anführungszeichen sind wörtlich so auf der Seite.
 - [Audio herunterladen] → Datei „Loslass-Ritual – was willst du nicht mehr tragen - Audio.mp3“
 - [Termin buchen] → https://calendly.com/gabriele-storz/the-path-of-grace-erstgesprach
 
-**Audio-Stand:** noch Platzhalter-Ton — das echte Audio fehlt noch.
+**Audio-Stand:** echter Track eingebunden (ca. 6 Min.).
 
 ---
 
@@ -1073,7 +1073,7 @@ Texte in Anführungszeichen sind wörtlich so auf der Seite.
 >
 > **Rückschau – was hat dich dieses Jahr getragen?**
 >
-> Player: ▶ · Fortschrittsbalken · Laufzeit „ca. 5 Min.“
+> Player: ▶ · Fortschrittsbalken · Laufzeit „ca. 7 Min.“
 >
 > [Mehr über Path of Grace →]
 
@@ -1082,7 +1082,7 @@ Texte in Anführungszeichen sind wörtlich so auf der Seite.
 - [Audio herunterladen] → Datei „Rückschau – was hat dich dieses Jahr getragen - Audio.mp3“
 - [Termin buchen] → https://calendly.com/gabriele-storz/the-path-of-grace-erstgesprach
 
-**Audio-Stand:** noch Platzhalter-Ton — das echte Audio fehlt noch.
+**Audio-Stand:** echter Track eingebunden (ca. 7 Min.).
 
 ---
 
@@ -1178,7 +1178,7 @@ Texte in Anführungszeichen sind wörtlich so auf der Seite.
 >
 > **Wintersonnwende – Licht in der längsten Nacht**
 >
-> Player: ▶ · Fortschrittsbalken · Laufzeit „ca. 5 Min.“
+> Player: ▶ · Fortschrittsbalken · Laufzeit „ca. 10 Min.“
 >
 > [Mehr über Path of Grace →]
 
@@ -1187,7 +1187,7 @@ Texte in Anführungszeichen sind wörtlich so auf der Seite.
 - [Audio herunterladen] → Datei „Wintersonnwende – Licht in der längsten Nacht - Audio.mp3“
 - [Termin buchen] → https://calendly.com/gabriele-storz/the-path-of-grace-erstgesprach
 
-**Audio-Stand:** noch Platzhalter-Ton — das echte Audio fehlt noch.
+**Audio-Stand:** echter Track eingebunden (ca. 10 Min.).
 
 ---
 
@@ -1384,6 +1384,6 @@ Texte in Anführungszeichen sind wörtlich so auf der Seite.
 
 ## Offene Punkte
 
-- Echte Audios fehlen noch bei Türchen 11, 13, 15, 17, 19, 21, 23 — dort läuft derzeit der Platzhalter-Ton.
+- Echte Audios fehlen noch bei Türchen 23 — dort läuft derzeit der Platzhalter-Ton.
 - Türchen 2 ist das einzige Coupon-Türchen (Code WZA3N268).
 - Die Tages-Logik: ein Türchen ist „heute“ am eigenen Datum, danach „geöffnet“, davor „geschlossen“.
